@@ -1,0 +1,178 @@
+export const LAB_MODULES = [
+  {
+    id: 'dental-anatomy',
+    title: 'Dental Anatomy Laboratory',
+    shortTitle: 'Dental Anatomy',
+    category: 'Foundational Morphology',
+    difficulty: 'Year 1–2 · Core',
+    description:
+      'Interactive layer-by-layer inspection of enamel, dentin, pulp horns, root furcations, and occlusal grooves across all 32 teeth.',
+    accent: 'cyan',
+    metrics: [
+      { label: 'Resolution', value: '12 µm' },
+      { label: 'Layers', value: '4 Tissues' },
+      { label: 'Teeth Indexed', value: '32 FDI' },
+    ],
+    steps: [
+      'Inspect coronal enamel contour & cusp ridge inclinations',
+      'Toggle dentin-enamel junction (DEJ) transparency',
+      'Trace root canal orifices & apical delta morphology',
+      'Verify axial wall convergence and cervical constriction',
+    ],
+    defaultPreset: 'anatomy',
+  },
+  {
+    id: 'crown-bridge',
+    title: 'Crown & Bridge Design',
+    shortTitle: 'Crown & Bridge',
+    category: 'Fixed Prosthodontics',
+    difficulty: 'Year 3–4 · Clinical',
+    description:
+      'Design full-coverage monolithic zirconia crowns and 3-unit fixed dental prostheses with precision margin line & occlusal clearance analysis.',
+    accent: 'blue',
+    metrics: [
+      { label: 'Marginal Gap', value: '32 µm' },
+      { label: 'Connector Area', value: '11.4 mm²' },
+      { label: 'Cement Space', value: '45 µm' },
+    ],
+    steps: [
+      'Evaluate abutment preparation taper (6°–10° total convergence)',
+      'Detect chamfer finish line & verify smooth path of insertion',
+      'Sculpt pontic ridge-lap contact and occlusal contacts',
+      'Validate interproximal contacts and minimum material thickness',
+    ],
+    defaultPreset: 'crown',
+  },
+  {
+    id: 'implant-planning',
+    title: 'Dental Implant Planning',
+    shortTitle: 'Implant Planning',
+    category: 'Surgical Guided Workflow',
+    difficulty: 'Year 4 · Residency',
+    description:
+      'Virtual 3D fixture placement inside cortical/trabecular bone with safety margins to the inferior alveolar nerve and adjacent roots.',
+    accent: 'emerald',
+    metrics: [
+      { label: 'Fixture', value: 'Ø4.1 × 10 mm' },
+      { label: 'Nerve Clearance', value: '2.4 mm' },
+      { label: 'Insertion Torque', value: '38 Ncm' },
+    ],
+    steps: [
+      'Assess alveolar ridge width and cortical plate thickness',
+      'Align titanium fixture axis toward prosthetic crown fossa',
+      'Verify minimum 1.5 mm buccal/lingual bone plate and 2 mm nerve safety',
+      'Seat custom titanium abutment & screw-retained zirconia crown',
+    ],
+    defaultPreset: 'implant',
+  },
+  {
+    id: 'orthodontic-simulation',
+    title: 'Orthodontic Simulation',
+    shortTitle: 'Ortho Simulation',
+    category: 'Biomechanics & Alignment',
+    difficulty: 'Residency · Specialist',
+    description:
+      'Simulate bracket positioning, NiTi archwire deflection, root torque, and progressive tooth movement stages from crowding to Class I.',
+    accent: 'violet',
+    metrics: [
+      { label: 'Active Stage', value: 'Step 14 / 24' },
+      { label: 'Archwire', value: '0.019×0.025' },
+      { label: 'Torque Δ', value: '+4.8°' },
+    ],
+    steps: [
+      'Bond MBT prescription brackets along facial axis of clinical crown',
+      'Engage initial 0.014" thermal NiTi leveling archwire',
+      'Track mesio-distal rotation and vertical leveling across stages',
+      'Verify final Class I canine coupling and overbite harmony',
+    ],
+    defaultPreset: 'ortho',
+  },
+  {
+    id: 'veneer-design',
+    title: 'Veneer Design Studio',
+    shortTitle: 'Veneer Studio',
+    category: 'Esthetic Dentistry',
+    difficulty: 'Year 4 · Esthetics',
+    description:
+      'Ultra-thin 0.3–0.6 mm lithium disilicate porcelain laminate veneers with golden-proportion smile framing and translucent incisal halo.',
+    accent: 'amber',
+    metrics: [
+      { label: 'Min Thickness', value: '0.35 mm' },
+      { label: 'Shade', value: 'BL3 / Emax' },
+      { label: 'Golden Ratio', value: '98.2%' },
+    ],
+    steps: [
+      'Analyze labial reduction depth using calibrated depth-cut guides',
+      'Design emergence profile and incisal edge translucency zone',
+      'Check protrusive guidance clearance across maxillary incisors',
+      'Preview final ceramic surface texture and micro-perikymata',
+    ],
+    defaultPreset: 'veneer',
+  },
+  {
+    id: 'cad-cam-lab',
+    title: 'CAD/CAM Dental Laboratory',
+    shortTitle: 'CAD/CAM Lab',
+    category: 'Digital Manufacturing',
+    difficulty: 'Technician · Master',
+    description:
+      '5-axis milling simulation, zirconia puck nesting, sprue placement, sintering shrinkage compensation, and toolpath verification.',
+    accent: 'cyan',
+    metrics: [
+      { label: 'Sinter Factor', value: '1.238×' },
+      { label: 'Spindle RPM', value: '48,000' },
+      { label: 'Est. Mill Time', value: '11m 40s' },
+    ],
+    steps: [
+      'Nest restoration inside multi-layered 98 mm zirconia disc',
+      'Place stabilizing sinter sprues along non-occlusal axial walls',
+      'Simulate 5-axis roughing and 0.6 mm diamond finishing passes',
+      'Apply 20% volumetric sintering shrinkage preview',
+    ],
+    defaultPreset: 'cadcam',
+  },
+  {
+    id: 'digital-impression',
+    title: 'Digital Impression Viewer',
+    shortTitle: 'Digital Impression',
+    category: 'Intraoral Optical Scanning',
+    difficulty: 'Year 2–4 · Core',
+    description:
+      'Inspect high-density intraoral optical scan meshes, undercut heatmaps, occlusal contact intensity maps, and bite registration alignment.',
+    accent: 'teal',
+    metrics: [
+      { label: 'Triangle Count', value: '412,800' },
+      { label: 'Scan Trueness', value: '14 µm' },
+      { label: 'Contacts', value: '18 Points' },
+    ],
+    steps: [
+      'Switch between true-color optical scan, wireframe, and curvature map',
+      'Identify undercut zones relative to the chosen path of insertion',
+      'Evaluate interocclusal contact pressure points (green to red scale)',
+      'Export watertight STL/PLY mesh for prosthetic CAD design',
+    ],
+    defaultPreset: 'impression',
+  },
+  {
+    id: 'tooth-restoration',
+    title: 'Tooth Restoration Simulator',
+    shortTitle: 'Restoration Sim',
+    category: 'Operative Dentistry',
+    difficulty: 'Year 2–3 · Operative',
+    description:
+      'Step-by-step Class I & Class II caries excavation, cavity preparation geometry, selective etching, and layered composite sculpting.',
+    accent: 'sky',
+    metrics: [
+      { label: 'Cavity Class', value: 'Class II MO' },
+      { label: 'C-Factor', value: '2.1' },
+      { label: 'Pulp Distance', value: '1.8 mm' },
+    ],
+    steps: [
+      'Map carious lesion extent relative to pulp horns',
+      'Execute conservative occlusal outline & rounded internal line angles',
+      'Place incremental dentin-shade composite oblique layers',
+      'Sculpt primary & secondary occlusal anatomy and check marginal seal',
+    ],
+    defaultPreset: 'restoration',
+  },
+]
